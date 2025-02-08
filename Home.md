@@ -1,10 +1,11 @@
 # LUPE 2.0 App
 
 <p align="center">
-<img src="public/logo.png" width="400">
+<img src="https://raw.githubusercontent.com/justin05423/LUPE-2.0-App/main/public/logo.png" width="400">
 </p>
 
 <p align="center">
+
 Introducing LUPE 2.0 APP, the innovative analysis pipeline predicting pain behavior in mice. 
 With our platform, you can input pose and classify mice behavior inside the LUPE Box. 
 With in-depth analysis and interactive visuals, as well as downloadable CSVs for easy integration into your existing workflow.
@@ -19,7 +20,7 @@ Try LUPE today and unlock a new level of insights into animal behavior!
 - [App Guide](#app-guide)
 - [Contacting](#contacting)
 
-![Annotated Vids](public/annotated_vids_all.gif)
+![Annotated Vids](https://raw.githubusercontent.com/justin05423/LUPE-2.0-App/main/public/annotated_vids_all.gif)
 
 ---
 
