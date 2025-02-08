@@ -41,7 +41,7 @@ Now that you have the app opened, let's set up your project! (If not follow link
 <details>
   <summary> Walkthrough Snapshot - Naming Project, Groups, and Conditions</summary>
 
-  ![1 Setting Up Your Project](demo_app/1%20Preprocessing_NameProjectGroupsConditions.png)
+  ![1 Setting Up Your Project](https://github.com/justin05423/LUPE-2.0-App/blob/main/demo_app/1%20Preprocessing_NameProjectGroupsConditions.png)
 
 </details>
 
@@ -54,7 +54,7 @@ Now that you have the app opened, let's set up your project! (If not follow link
 <details>
   <summary> Walkthrough Snapshot - Reviewing Uploaded Files & Starting Preprocessing</summary>
 
-  ![2 Reviewing Uploaded Files & Beginning Preprocess Data Directory](demo_app/2%20Preprocessing_CheckFileDataDirectory_BeginStep1.png)
+  ![2 Reviewing Uploaded Files & Beginning Preprocess Data Directory](https://github.com/justin05423/LUPE-2.0-App/blob/main/demo_app/2%20Preprocessing_CheckFileDataDirectory_BeginStep1.png)
 
 </details>
 
@@ -68,14 +68,14 @@ Now that you have the app opened, let's set up your project! (If not follow link
 <details>
   <summary> Walkthrough Snapshot - Running Step 2 - Extract Features</summary>
 
-  ![3 Preprocess Features Directory](demo_app/3%20Preprocessing_Step2ExtractFeatures.png)
+  ![3 Preprocess Features Directory](https://github.com/justin05423/LUPE-2.0-App/blob/main/demo_app/3%20Preprocessing_Step2ExtractFeatures.png)
 
 </details>
 
 <details>
   <summary> Walkthrough Snapshot - Step 2 Extraction Complete</summary>
 
-  ![Step 3 - Extraction Complete](demo_app/4%20Preprocessing_Step2ExtractFeatures_Complete.png)
+  ![Step 3 - Extraction Complete](https://github.com/justin05423/LUPE-2.0-App/blob/main/demo_app/4%20Preprocessing_Step2ExtractFeatures_Complete.png)
 
 </details>
 
@@ -85,9 +85,9 @@ Now that you have the app opened, let's set up your project! (If not follow link
 > 3. After **Step 3 is complete**, preprocessing is finished, and you can begin the **LUPE analysis pipeline**.  
 
 <details>
-  <summary> Walkthrough Snapshot - Running Step 3 - Predict Behaviors</summary>
+  <summary> Walkthrough Snapshot - Finishing Step 3 - Predict Behaviors</summary>
 
-  ![4 Preprocess Behavior Directory](demo_app/5%20Preprocessing_Step3PredictBehaviors.png)
+  ![4 Preprocess Behavior Directory](https://github.com/justin05423/LUPE-2.0-App/blob/main/demo_app/5%20Preprocessing_Step3PredictBehaviors.png)
 
 </details>
 
@@ -100,19 +100,19 @@ Now that you have the app opened, let's set up your project! (If not follow link
 > 6. The analysis will complete **immediately**, generating:
 >    - **SVG images** with graphical results.  
 >    - **CSV files** containing the extracted data.
-> 7. [🔍 View Demo Data Output](LUPEAPP_processed_dataset/demo_FormalinResponse/figures/)
+> 7. [🔍 View Demo Data Output](https://github.com/justin05423/LUPE-2.0-App/tree/main/LUPEAPP_processed_dataset/demo_FormalinResponse/figures)
 
 <details>
   <summary> Walkthrough Snapshot - Quick Setup for Analysis</summary>
 
-  ![Step 5 - Analysis Quick Setup](demo_app/6%20Analysis_QuickSetUp.png)
+  ![Step 5 - Analysis Quick Setup](https://github.com/justin05423/LUPE-2.0-App/blob/main/demo_app/6%20Analysis_QuickSetUp.png)
 
 </details>
 
 <details>
   <summary> Walkthrough Snapshot - Selecting an Analysis Type</summary>
 
-  ![Step 5 - Selecting Analysis](demo_app/7%20Select%20Analysis.png)
+  ![Step 5 - Selecting Analysis](https://github.com/justin05423/LUPE-2.0-App/blob/main/demo_app/7%20Select%20Analysis.png)
 
 </details>
 
@@ -129,7 +129,7 @@ Some analyses require **user input** to define variables associated with the out
 <details>
   <summary> Walkthrough Snapshot - Behavior Binned-Ratio Timeline Input</summary>
 
-  ![Behavior Binned-Ratio Timeline](demo_app/Input1%20Behavior%20Binned-Ratio%20Timeline.png)
+  ![Behavior Binned-Ratio Timeline](https://github.com/justin05423/LUPE-2.0-App/blob/main/demo_app/Input1%20Behavior%20Binned-Ratio%20Timeline.png)
 
 </details>
 
@@ -141,7 +141,7 @@ Some analyses require **user input** to define variables associated with the out
 <details>
   <summary> Walkthrough Snapshot - Behavior Timepoint Comparison Input</summary>
 
-  ![Behavior Timepoint Comparison](demo_app/Input2%20Behavior%20Timepoint%20Comparison.png)
+  ![Behavior Timepoint Comparison](https://github.com/justin05423/LUPE-2.0-App/blob/main/demo_app/Input2%20Behavior%20Timepoint%20Comparison.png)
 
 </details>
 
@@ -152,7 +152,7 @@ Some analyses require **user input** to define variables associated with the out
 <details>
   <summary> Walkthrough Snapshot - Behavior Kinematx Input</summary>
 
-  ![Behavior Kinematx](demo_app/Input3%20Behavior%20Kinematx.png)
+  ![Behavior Kinematx](https://github.com/justin05423/LUPE-2.0-App/blob/main/demo_app/Input3%20Behavior%20Kinematx.png)
 
 </details>
 
@@ -172,14 +172,14 @@ If you've previously processed a project and want to reload it, follow these ste
 <details>
   <summary> Walkthrough Snapshot - Reloading a Project in Processing Workflow</summary>
 
-  ![Reloading Project - Step 1](demo_app/S1a%20Reloading%20Project.png)
+  ![Reloading Project - Step 1](https://github.com/justin05423/LUPE-2.0-App/blob/main/demo_app/S1a%20Reloading%20Project.png)
 
 </details>
 
 <details>
   <summary> Walkthrough Snapshot - Reloading a Project in Analysis Pipeline</summary>
 
-  ![Reloading Project - Step 2](demo_app/S1b%20Reloading%20Project.png)
+  ![Reloading Project - Step 2](p/blob/main/demo_app/S1b%20Reloading%20Project.png)
 
 </details>
 
