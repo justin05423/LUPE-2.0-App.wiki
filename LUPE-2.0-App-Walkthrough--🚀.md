@@ -1,5 +1,3 @@
-# LUPE 2.0 App Walkthrough 🚀  
-
 Welcome to the **LUPE 2.0 App Walkthrough**! 
 
 This guide will take you through each step of using the LUPE 2.0 App, from loading your data to analyzing mouse behavior. Whether you're a first-time user or need a refresher, follow along with the detailed instructions and screenshots.  
