@@ -20,7 +20,7 @@ Want to trial-run the full app pipeline? Or jump straight into the LUPE Analysis
 - [📌 NOTE: Analyses with User Inputs](#📌-note-analyses-with-user-inputs)  
   - [Behavior Binned-Ratio Timeline](#behavior-binned-ratio-timeline)  
   - [Behavior Timepoint Comparison](#behavior-timepoint-comparison)  
-  - [Behavior Kinematx](#behavior-kinematx)  
+  - [Behavior Kinematx](#behavior-kinematx) 
 - [📌 NOTE: Reloading Previous Projects Already Processed?](#📌-note-reloading-previous-projects-already-processed)  
 - [💡 Pro Tips](#💡-pro-tips)  
 
@@ -118,7 +118,7 @@ Now that you have the app opened, let's set up your project! (If not follow link
 
 ---
 
-### 📌 NOTE: Analyses with User Inputs  
+### 📌 NOTE Analyses with User Inputs  
 
 Some analyses require **user input** to define variables associated with the output. Below are the required inputs for specific analyses:
 
@@ -158,7 +158,7 @@ Some analyses require **user input** to define variables associated with the out
 
 ---
 
-### 📌 NOTE: Reloading Previous Projects Already Processed?  
+### 📌 NOTE Reloading Previous Projects Already Processed?  
 
 If you've previously processed a project and want to reload it, follow these steps:
 
