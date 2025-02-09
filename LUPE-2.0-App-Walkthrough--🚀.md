@@ -21,7 +21,7 @@ Want to trial-run the full app pipeline? Or jump straight into the LUPE Analysis
   - [Behavior Binned-Ratio Timeline](#behavior-binned-ratio-timeline)  
   - [Behavior Timepoint Comparison](#behavior-timepoint-comparison)  
   - [Behavior Kinematx](#behavior-kinematx)  
-- [📌 NOTE: Reloading Previous Projects Already Processed](#note-reloading-previous-projects-already-processed)  
+- [📌 NOTE: Reloading Previous Projects Already Processed](https://github.com/justin05423/LUPE-2.0-App/wiki/LUPE-2.0-App-Walkthrough--%F0%9F%9A%80#-note-reloading-previous-projects-already-processed)  
 - [💡 Pro Tips](#pro-tips)  
 
 ---
