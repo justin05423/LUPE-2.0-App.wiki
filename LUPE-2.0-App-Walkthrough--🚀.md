@@ -17,7 +17,7 @@ Want to trial-run the full app pipeline? Or jump straight into the LUPE Analysis
 - [3️⃣ Preprocess Features Directory](#3️⃣-preprocess-features-directory)  
 - [4️⃣ Preprocess Behavior Directory](#4️⃣-preprocess-behavior-directory)  
 - [5️⃣ Analysis Pipeline Setup](#5️⃣-analysis-pipeline-setup)  
-- [📌 NOTE: Analyses with User Inputs](#note-analyses-with-user-inputs)  
+- [📌 NOTE: Analyses with User Inputs](https://github.com/justin05423/LUPE-2.0-App/wiki/LUPE-2.0-App-Walkthrough--%F0%9F%9A%80#-note-analyses-with-user-inputs)  
   - [Behavior Binned-Ratio Timeline](#behavior-binned-ratio-timeline)  
   - [Behavior Timepoint Comparison](#behavior-timepoint-comparison)  
   - [Behavior Kinematx](#behavior-kinematx)  
