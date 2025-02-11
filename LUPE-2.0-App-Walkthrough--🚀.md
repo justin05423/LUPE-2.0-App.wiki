@@ -13,7 +13,7 @@ Want to trial-run the full app pipeline? Or jump straight into the LUPE Analysis
 
 ## 📌 Table of Contents  
 - [1️⃣ Setting Up Your Project](#1️⃣-setting-up-your-project)  
-- [2️⃣ Reviewing Uploaded Files & Beginning Preprocess Data Directory](#2️⃣-reviewing-uploaded-files--beginning-preprocess-data-directory)  
+- [2️⃣ Reviewing Uploaded Files & Beginning Preprocess Pose Data Directory](#2️⃣-reviewing-uploaded-files--beginning-preprocess-data-directory)  
 - [3️⃣ Preprocess Features Directory](#3️⃣-preprocess-features-directory)  
 - [4️⃣ Preprocess Behavior Directory](#4️⃣-preprocess-behavior-directory)  
 - [5️⃣ Analysis Pipeline Setup](#5️⃣-analysis-pipeline-setup)  
