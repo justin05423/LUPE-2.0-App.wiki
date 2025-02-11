@@ -179,7 +179,7 @@ If you've previously processed a project and want to reload it, follow these ste
 <details>
   <summary> Walkthrough Snapshot - Reloading a Project in Analysis Pipeline</summary>
 
-  ![Reloading Project - Step 2](p/blob/main/demo_app/S1b%20Reloading%20Project.png)
+  ![Reloading Project - Step 2](https://github.com/justin05423/LUPE-2.0-App/blob/main/demo_app/S1b%20Reloading%20Project.png)
 
 </details>
 
