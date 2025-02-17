@@ -27,7 +27,7 @@ Want to trial-run the full app pipeline? Or jump straight into the LUPE Analysis
 ---
 
 ### 1️⃣ Setting Up Your Project  
-Now that you have the app opened, let's set up your project! (If not follow link [here](https://github.com/justin05423/LUPE-2.0-App/tree/main?tab=readme-ov-file#installation-guide) to install/open app.
+Now that you have the app opened, let's set up your project! (If not follow link [here](https://github.com/justin05423/LUPE-2.0-App/tree/main?tab=readme-ov-file#installation-guide) to install/open app.)
 
 > 1. Navigate to the **“Preprocessing Workflow”** tab.
 > 2. In the **main panel**, enter a name for your project in the **“Enter Project Name”** field.
