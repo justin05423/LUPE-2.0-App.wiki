@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-
 Introducing LUPE 2.0 APP, the innovative analysis pipeline predicting pain behavior in mice. 
 With our platform, you can input pose and classify mice behavior inside the LUPE Box. 
 With in-depth analysis and interactive visuals, as well as downloadable CSVs for easy integration into your existing workflow.
+</p>
 
 <p align="center">
 Try LUPE today and unlock a new level of insights into animal behavior!
