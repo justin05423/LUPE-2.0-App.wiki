@@ -27,11 +27,12 @@ Want to trial-run the full app pipeline? Or jump straight into the LUPE Analysis
 ---
 
 ### 1️⃣ Setting Up Your Project  
-Now that you have the app opened, let's set up your project! (If not follow link [here](https://github.com/justin05423/LUPE-2.0-App/tree/main?tab=readme-ov-file#installation-guide) to install/open app.)
+Now that you have the app opened, let's set up your project! (If not follow link [here](https://github.com/justin05423/LUPE-2.0-App/tree/main?tab=readme-ov-file#local-installation-guide) to install/open app.)
 
 > 1. Navigate to the **“Preprocessing Workflow”** tab.
-> 2. In the **main panel**, enter a name for your project in the **“Enter Project Name”** field.
-> 3. Use the **left sidebar** to customize your data organization:  
+> 2. In the **first panel**, Select an existing project or create a new one. Let's "Create New Project..." for now:)
+> 3. Enter a name for your project in the **“Enter Project Name”** field. 💡 Tip: If you're creating a new project, avoid spaces in the project name to prevent confusion with code and file paths. Use underscores (_) instead (e.g., 'Formalin_Test_01').
+> 4. Use the **left sidebar** to customize your data organization and upload the LUPE-DLC analyzed video data files (DLC CSV files with pose estimation):  
 >    - Set the **number of groups** for your data.  
 >    - Assign a **name for each group**.  
 >    - Specify the **number of conditions** within each group.  
@@ -45,14 +46,22 @@ Now that you have the app opened, let's set up your project! (If not follow link
 
 </details>
 
-### 2️⃣ Reviewing Uploaded Files & Beginning Preprocess Data Directory
+### 2️⃣ Reviewing Uploaded Files & Beginning Step 1 Preprocess Data Directory
 > 1. Review the uploaded files to ensure they are correctly organized according to the specified **group** and **condition** structure.  
 > 2. Once verified, **begin Step 1 of preprocessing**.
 >    - This step will store all the **LUPE-DLC output data** of your project into a designated directory.
 > 3. Time for Step 1 of preprocessing depends on amount of loaded, but usually takes **about less than 5 minutes** for a project with about 30 CSV files.
+> 4. After this, you should have in the LUPE-2.0-App sub-folder "LUPEAPP_processed_dataset", your project created. Here, you will find now find a file "raw_data_{project-name}.pkl" file and a "project_info_{project-name}.txt" file. 💡 Tip: If you restart the app, you can now "Select an existing project..." and load any project you created. The groups and conditions will automatically update with your project's information.
 
 <details>
   <summary> Walkthrough Snapshot - Reviewing Uploaded Files & Starting Preprocessing</summary>
+
+  ![2 Reviewing Uploaded Files & Beginning Preprocess Data Directory](https://github.com/justin05423/LUPE-2.0-App/blob/main/demo_app/2%20Preprocessing_CheckFileDataDirectory_BeginStep1.png)
+
+</details>
+
+<details>
+  <summary> Walkthrough Snapshot - Loading existing project </summary>
 
   ![2 Reviewing Uploaded Files & Beginning Preprocess Data Directory](https://github.com/justin05423/LUPE-2.0-App/blob/main/demo_app/2%20Preprocessing_CheckFileDataDirectory_BeginStep1.png)
 
