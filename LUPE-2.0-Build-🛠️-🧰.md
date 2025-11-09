@@ -44,11 +44,38 @@
 
 <h3><strong>Assembly Reference Layout</strong></h3>
 
+<!-- Main reference layout -->
 <p align="center">
   <img src="https://github.com/user-attachments/assets/819ae2bb-ef67-4d0a-a9b8-4193070edc09" alt="LUPE Chamber Layout" width="800"/>
 </p>
+<p align="center"><em>Figure 1: LUPE chamber layout and component arrangement.</em></p>
 
-<p align="center"><em>Figure: Example LUPE chamber layout and component arrangement.</em></p>
+<!-- Additional build reference images -->
+
+<p align="center">
+  <img src="https://github.com/justin05423/LUPE-2.0-App/raw/main/images/image%20(0).png" alt="Completed LUPE Chamber" width="800"/><br/>
+  <em>Figure 2: Completed LUPE chamber ready for recording.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/justin05423/LUPE-2.0-App/raw/main/images/image%20(2).png" alt="Schematic of Parts" width="800"/><br/>
+  <em>Figure 3: Schematic of top-down and internal placement of parts.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/justin05423/LUPE-2.0-App/raw/main/images/image%20(3).png" alt="Top Down Platform View" width="800"/><br/>
+  <em>Figure 4: Top-down view of the LUPE platform.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/justin05423/LUPE-2.0-App/raw/main/images/image%20(6).png" alt="Breadboard Base" width="800"/><br/>
+  <em>Figure 5: Breadboard for the base of the LUPE chamber.</em>
+</p>
+
+<p align="center">
+  <img src="https://github.com/justin05423/LUPE-2.0-App/raw/main/images/image%20(7).png" alt="Infrared LED Wiring" width="800"/><br/>
+  <em>Figure 6: Infrared LED wiring and connection layout.</em>
+</p>
 
 <hr/>
 
