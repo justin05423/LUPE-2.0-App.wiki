@@ -24,6 +24,7 @@ That repository provides the core analysis pipeline, reproducible Jupyter notebo
 - [System Requirements](#system-requirements)
 - [Installation Guide](#installation-guide)
 - [App Guide](#app-guide)
+- [Physical System Build](#physical-system-build)
 - [Contacting](#contacting)
 
 ![Annotated Vids](https://raw.githubusercontent.com/justin05423/LUPE-2.0-App/main/public/annotated_vids_all.gif)
@@ -79,6 +80,11 @@ DeepLabCut<sup>1,2</sup> and A-SOiD<sup>3</sup> were used to create LUPE-2.0 mod
 
 # App Guide
 For a detailed walkthrough on using the LUPE 2.0 App, check out the [App Walkthrough](https://github.com/justin05423/LUPE-2.0-App/wiki/LUPE-2.0-App-Walkthrough--%F0%9F%9A%80).
+
+---
+
+# Physical System Build
+For an overview on building the LUPE 2.0 System, check out the [Build](https://github.com/justin05423/LUPE-2.0-App/wiki/LUPE-2.0-Build-%F0%9F%9B%A0%EF%B8%8F-%F0%9F%A7%B0).
 
 ---
 # Contacting
