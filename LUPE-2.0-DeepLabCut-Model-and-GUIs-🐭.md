@@ -59,9 +59,9 @@ The names in the left column are the column headers in the pose CSV (and in `uti
 | `nose` | Snout |
 | `mouth` | Lower jaw |
 | `l_forepaw` | Left forepaw, palm |
-| `l_forepaw_digit` | Left forepaw, 3rd digit |
+| `l_forepaw_digit` | Left forepaw, 2nd digit |
 | `r_forepaw` | Right forepaw, palm |
-| `r_forepaw_digit` | Right forepaw, 3rd digit |
+| `r_forepaw_digit` | Right forepaw, 2nd digit |
 | `l_hindpaw` | Left hindpaw, plantar pad |
 | `l_hindpaw_digit1` to `_digit5` | Left hindpaw, digits 1 to 5 |
 | `r_hindpaw` | Right hindpaw, plantar pad |
@@ -255,7 +255,39 @@ For four-chamber LUPE recordings: four mice in one 768 x 770 frame. The GUI crop
 
 **Launch:** double-click `launch_multichamber_lupe_gui.bat` and choose the environment as above.
 
-<!-- Screenshot of the Multi-Chamber window could go here -->
+<details>
+<summary><b>📸 Screenshots: what the Multi-Chamber GUI looks like (click to expand)</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/justin05423/LUPE-2.0-App/main/images/dlc/mc_crop_layout.png" alt="Four-chamber frame with the four crop boxes" width="600"/>
+</p>
+<p align="center"><em>The four chambers in one 768 x 770 frame and the default crop boxes. Crops are given as [x1, x2, y1, y2]: (x1, y1) is the top-left corner and (x2, y2) the bottom-right, with pixels counted from the top-left of the frame. Adjacent boxes overlap slightly (for example y 385 to 405) so a mouse sitting on a divider is not cut off.</em></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/justin05423/LUPE-2.0-App/main/images/dlc/mc_step_crops_and_animals.png" alt="Crops and animals step" width="900"/>
+</p>
+<p align="center"><em>Crops and animals. Type the four mouse IDs (each chamber has its own color, used in every output filename), then step through the videos. Each shows a random frame with the crop boxes; drag an edge or corner to resize, drag inside to move, or type the numbers. "Keep for this video" saves the crops; "Carry these crops forward" applies them to all later videos in the folder.</em></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/justin05423/LUPE-2.0-App/main/images/dlc/mc_step_model_check.png" alt="Model check step" width="900"/>
+</p>
+<p align="center"><em>Model check. The top pane shows what the config file resolves to (engine, iteration, shuffle, snapshot) and every model found under the model folders. The list below must be all PASS before analysis: DeepLabCut importable, config found, environment can run the config's engine, GPU visible, model resolved, videos readable, frame size is a LUPE standard, mouse IDs valid. The bottom-left corner of the window always shows the environment, DLC version and which engines can see a GPU.</em></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/justin05423/LUPE-2.0-App/main/images/dlc/mc_step_dlc_analysis.png" alt="DLC Analysis step" width="900"/>
+</p>
+<p align="center"><em>DLC Analysis. One progress bar counts chamber analyses across all folders. The log shows each chamber's crop, the source video and the renamed output (MouseID_chamber_video). DLC's own frame-by-frame progress prints in the console window behind the GUI.</em></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/justin05423/LUPE-2.0-App/main/images/dlc/mc_step_labeled_videos.png" alt="Labeled videos step" width="900"/>
+</p>
+<p align="center"><em>Labeled videos (optional). Pick which video and chamber pairs to render; one per chamber is usually enough for QC. "Show cropped chamber only" renders just the crop rather than the full frame.</em></p>
+
+> Screenshots are from an earlier build (v0.5.5, TensorFlow engine), in which the Model check came after the Crops step. In the current version the Model step is first and the steps are numbered as listed above; the panes themselves are the same.
+
+</details>
+
 
 **Steps**
 
