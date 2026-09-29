@@ -59,9 +59,9 @@ The names in the left column are the column headers in the pose CSV (and in `uti
 | `nose` | Snout |
 | `mouth` | Lower jaw |
 | `l_forepaw` | Left forepaw, palm |
-| `l_forepaw_digit` | Left forepaw, 2nd digit |
+| `l_forepaw_digit` | Left forepaw, 3nd digit |
 | `r_forepaw` | Right forepaw, palm |
-| `r_forepaw_digit` | Right forepaw, 2nd digit |
+| `r_forepaw_digit` | Right forepaw, 3nd digit |
 | `l_hindpaw` | Left hindpaw, plantar pad |
 | `l_hindpaw_digit1` to `_digit5` | Left hindpaw, digits 1 to 5 |
 | `r_hindpaw` | Right hindpaw, plantar pad |
